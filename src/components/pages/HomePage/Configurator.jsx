@@ -113,8 +113,7 @@ export default function AluminumProfileConfigurator({ optionsData }) {
   }, []);
 
   const updateDimensions = useCallback((field, value) => {
-    const clamped = Math.max(100, Math.min(2500, value));
-    setSelectedOptions((prev) => ({ ...prev, [field]: clamped }));
+    setSelectedOptions((prev) => ({ ...prev, [field]: value }));
   }, []);
 
   const updateQuantity = useCallback((change) => {

@@ -39,11 +39,9 @@ export const DimensionsCard = ({
             <Input
               id={dim}
               type="number"
-              min="100"
-              max="2500"
               value={selectedOptions[dim]}
               onChange={(e) =>
-                updateDimensions(dim, Number.parseInt(e.target.value) || 100)
+                updateDimensions(dim, Number.parseInt(e.target.value))
               }
               className="mt-1"
             />
